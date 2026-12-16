@@ -26,6 +26,3 @@ No dia a dia eu cuido de:
 
 Uso o **Claude Code** no dia a dia para investigar bugs, revisar riscos antes do PR (credenciais expostas, compatibilidade e mudanças no banco) e automatizar o fluxo de tarefas.
 
-###📫 Contato
-
-#[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinicius-resende-pires/)
